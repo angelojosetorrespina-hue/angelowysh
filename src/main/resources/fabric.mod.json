@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "tejedor",
+  "version": "1.0.0",
+  "name": "Tejedor Nocturno",
+  "environment": "*",
+  "entrypoints": { "main": ["com.tejedor.TejedorMod"], "client": ["com.tejedor.Balanceo"] },
+  "mixins": ["tejedor.mixins.json"],
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
