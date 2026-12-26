@@ -1,0 +1,18 @@
+TEJEDOR NOCTURNO (Fabric 1.21.1)
+
+CREAR EL JAR SIN INSTALAR NADA
+1. Crea una cuenta en github.com y un repositorio nuevo.
+2. Descomprime el zip y sube su contenido (Add file > Upload files),
+   incluida la carpeta src.
+3. Comprueba que exista .github/workflows/build.yml. Si no se subió:
+   Add file > Create new file, escribe esa ruta y pega su contenido.
+4. Pestaña Actions > Crear jar. Cuando salga en verde, descarga "mod-jar".
+5. Usa el jar que NO termina en -sources. Ponlo en "mods" con Fabric API.
+
+JUGAR
+- Receta: hilo en las dos esquinas de arriba y cuero debajo de cada hilo.
+  En creativo: pestaña de herramientas.
+- Pon un guante en cada mano (la tecla F pasa uno a la izquierda).
+- Clic derecho: red derecha. Clic izquierdo: red izquierda. Mantén y suelta.
+- Cuadro verde junto a la mira: puedes disparar. Rojo: no hay enganche.
+- F5 para ver las animaciones. En servidores: allow-flight=true.
